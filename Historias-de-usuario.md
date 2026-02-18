@@ -8,4 +8,4 @@
 | [HU06](HU06) | Confirmar comercio | Como comerciante debo poder revisar los productos de los usuarios para confirmar su disponibilidad |
 | [HU07](HU07) | Asignar repartidor | Como gerente debo poder asignar un repartidor al pedido del usuario una vez confirmado para agilizar su entrega |
 | [HU08](HU08) | Actualizar estado | Como repartidor debo poder actualizar el estado del pedido en cualquier momento para mantener tranquilo al cliente |
-| [HU08](HU08) | Consultar estado | Como usuario debo poder consultar el estado del pedido en cualquier momento para saber como avanza mi pedido |
+| [HU09](HU09) | Consultar estado | Como usuario debo poder consultar el estado del pedido en cualquier momento para saber como avanza mi pedido |
