@@ -9,3 +9,4 @@
 | [HU07](HU07) | Asignar repartidor | Como gerente debo poder asignar un repartidor al pedido del usuario una vez confirmado para agilizar su entrega |
 | [HU08](HU08) | Actualizar estado | Como repartidor debo poder actualizar el estado del pedido en cualquier momento para mantener tranquilo al cliente |
 | [HU09](HU09) | Consultar estado | Como usuario debo poder consultar el estado del pedido en cualquier momento para saber como avanza mi pedido |
+| [HU10](HU10) | Calificar servicio | Como usuario debo poder calificar al repartidor como al comercio para brindar retroalimentación del sistema |
