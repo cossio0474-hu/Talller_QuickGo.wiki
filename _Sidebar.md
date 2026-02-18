@@ -1,2 +1,2 @@
-#Stakeholders del proyecto
+# Stakeholders del proyecto
 [Stakeholders](Stakeholders)
